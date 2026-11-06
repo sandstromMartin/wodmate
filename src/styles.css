@@ -258,3 +258,21 @@ html,body,#root{max-width:100%;overflow-x:hidden}
 
 /* Navigation back links for top-level library screens */
 .section-back-button { margin: 0 0 1.25rem; }
+
+
+/* Navigation and presentation toolbar refinements */
+.home-actions{display:flex;flex-wrap:nowrap;align-items:stretch;gap:9px}
+.home-actions .button{min-width:0;white-space:nowrap}
+.presentation-toolbar{display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:7px;min-height:0;padding:9px 0 10px}
+.presentation-brand{display:block;text-align:center;font-size:12px;letter-spacing:2px;line-height:1.2}
+.presentation-toolbar-actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:7px;width:100%}
+.presentation-toolbar-actions>button{min-width:0;width:100%;padding-left:6px;padding-right:6px;font-size:11px}
+.presentation-toolbar.details-hidden .presentation-brand{display:none}
+@media(max-width:560px){
+  .home-actions{gap:7px}
+  .home-actions .button{flex:1;justify-content:center;font-size:10px;padding:0 7px;min-height:40px}
+  .presentation-toolbar{gap:6px}
+  .presentation-brand{font-size:11px}
+  .presentation-toolbar-actions{gap:5px}
+  .presentation-toolbar-actions>button{font-size:10px;padding:0 4px;min-height:36px}
+}
