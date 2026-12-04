@@ -276,3 +276,27 @@ html,body,#root{max-width:100%;overflow-x:hidden}
   .presentation-toolbar-actions{gap:5px}
   .presentation-toolbar-actions>button{font-size:10px;padding:0 4px;min-height:36px}
 }
+
+/* AI screenshot import */
+.ai-import-modal{width:min(100%,520px)}
+.ai-import-description{font-size:12px;line-height:1.65;color:#a5ad9e;margin:15px 0 17px}
+.ai-upload-zone{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:9px;min-height:180px;padding:18px;border:1px dashed #65764a;border-radius:12px;background:#20271d;color:var(--lime)!important;text-align:center;cursor:pointer;margin-top:0!important}
+.ai-upload-zone strong{font-size:13px;color:#e9eee2}
+.ai-upload-zone span{font-size:10px;color:#929c88}
+.ai-image-preview{display:block;max-width:100%;max-height:310px;object-fit:contain;border-radius:8px}
+.ai-selected-file{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;color:#b7c0ae;font-size:10px}
+.ai-selected-file span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ai-import-error{margin:12px 0 0;color:#ff9a7b;font-size:11px;line-height:1.5}
+.ai-spinner{animation:ai-spin 1s linear infinite}
+@keyframes ai-spin{to{transform:rotate(360deg)}}
+.ai-import-shortcut{border-color:#566c3b!important;background:linear-gradient(135deg,#222a1e,#191d19)!important}
+.ai-import-shortcut>svg{color:var(--lime)}
+@media(max-width:560px){.ai-import-modal{width:100%;padding:19px}.ai-upload-zone{min-height:155px}.home-shortcuts{grid-template-columns:1fr 1fr}}
+
+
+/* Gemini API key input for private frontend testing */
+.ai-key-field{display:flex!important;flex-direction:column;gap:7px;margin:0 0 7px!important;color:#e9eee2!important;font-size:11px;font-weight:600}
+.ai-key-field input{width:100%;min-height:42px;border:1px solid #48533e;border-radius:9px;background:#151a14;color:#f0f3eb;padding:10px 12px;font:inherit;font-weight:400;outline:none}
+.ai-key-field input:focus{border-color:var(--lime);box-shadow:0 0 0 2px rgba(190,230,110,.12)}
+.ai-key-help{font-size:10px;line-height:1.55;color:#929c88;margin:0 0 14px}
+.ai-key-help a{color:var(--lime);text-decoration:underline;text-underline-offset:2px}
