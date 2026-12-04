@@ -300,3 +300,58 @@ html,body,#root{max-width:100%;overflow-x:hidden}
 .ai-key-field input:focus{border-color:var(--lime);box-shadow:0 0 0 2px rgba(190,230,110,.12)}
 .ai-key-help{font-size:10px;line-height:1.55;color:#929c88;margin:0 0 14px}
 .ai-key-help a{color:var(--lime);text-decoration:underline;text-underline-offset:2px}
+
+/* WODmate usability refinements */
+.advanced-fields-toggle{justify-self:start;display:inline-flex;align-items:center;gap:12px;margin-top:4px;max-width:max-content}
+.advanced-fields-toggle span{color:var(--lime);font-size:17px;line-height:1}
+.create-workout-modal{max-width:500px}
+.create-workout-intro{font-size:12px;color:#aab1a4;line-height:1.6;margin:13px 0 18px}
+.create-workout-choice{width:100%;display:flex;align-items:center;gap:13px;text-align:left;padding:15px;border:1px solid #46513d;background:#22291f;color:#eef2e7;border-radius:10px}
+.create-workout-choice:hover{border-color:var(--lime);background:#283122}
+.create-choice-icon{width:40px;height:40px;flex:0 0 40px;display:grid;place-items:center;border-radius:9px;background:#35432a;color:var(--lime)}
+.create-workout-choice strong,.create-workout-choice small{display:block}
+.create-workout-choice strong{font-size:13px;margin-bottom:4px}
+.create-workout-choice small{font-size:10px;color:#9da795}
+.create-workout-copy{border-top:1px solid #343c30;margin-top:18px;padding-top:16px;display:grid;gap:12px}
+.create-workout-copy label{display:grid;gap:7px;color:#a3ab9d;font-size:10px}
+.create-workout-copy select{width:100%;height:42px;padding:0 11px;background:#20241f;border:1px solid #46503e;border-radius:8px;color:#f0f3e9}
+.create-workout-copy .button{justify-self:end}
+.section-heading-actions .small-icon-button{border:1px solid #394233;background:#20251e}
+.section-heading-actions .small-icon-button:hover{color:var(--lime);border-color:#65794a}
+.section-heading-actions .small-icon-button:disabled{opacity:.3;cursor:default}
+@media(max-width:560px){.advanced-fields-toggle{max-width:100%;font-size:10px}.create-workout-modal{padding:18px}.create-workout-copy .button{width:100%;justify-content:center}.section-heading-actions{gap:3px!important}.section-heading-actions .small-icon-button{width:25px;height:27px}}
+/* Searchable pickers and free-form equipment details */
+.create-workout-copy input,.add-exercise-inline input,.workout-info-edit textarea{width:100%;background:#20241f;border:1px solid #46503e;border-radius:8px;color:#f0f3e9;padding:10px;font:inherit}
+.workout-info-edit textarea{display:block;margin-top:7px;resize:vertical;min-height:76px}
+
+/* WODmate searchable dropdowns */
+.smart-select{position:relative;margin-top:7px;isolation:isolate}
+.smart-select>input{width:100%;height:48px;padding:0 45px 0 14px;border:1px solid #414a3b;border-radius:10px;background:#171c16;color:#f0f3e9;font:500 13px 'DM Sans',sans-serif;outline:none;transition:border-color .18s,box-shadow .18s,background .18s}
+.smart-select>input::placeholder{color:#7f8978}
+.smart-select>input:focus{border-color:var(--lime);background:#1d241a;box-shadow:0 0 0 3px rgba(213,255,98,.13)}
+.smart-select-chevron{position:absolute;right:7px;top:7px;width:34px;height:34px;border:0;border-radius:7px;background:transparent;color:#aab39f;font-size:20px;cursor:pointer}
+.smart-select-chevron:hover{background:#2b3425;color:var(--lime)}
+.smart-select-menu{position:absolute;z-index:50;left:0;right:0;top:calc(100% + 7px);max-height:270px;overflow-y:auto;padding:5px;border:1px solid #46513d;border-radius:11px;background:#20271e;box-shadow:0 16px 38px rgba(0,0,0,.55);overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#58664b #20271e}
+.smart-select-option{display:flex;width:100%;flex-direction:column;align-items:flex-start;gap:4px;padding:10px 12px;border:0;border-radius:7px;background:transparent;color:#edf1e8;text-align:left;cursor:pointer;transition:background .15s}
+.smart-select-option strong{font-size:13px;font-weight:600;line-height:1.3}
+.smart-select-option small{font-size:10px;color:#929d89;line-height:1.35}
+.smart-select-option:hover,.smart-select-option:focus-visible{background:#303b29;outline:none}
+.smart-select-option:hover strong,.smart-select-option:focus-visible strong{color:var(--lime)}
+.smart-select-empty{padding:16px 12px;color:#929d89;font-size:12px}
+.copy-smart-select .smart-select-menu{max-height:245px}
+
+/* WODmate searchable dropdowns */
+.smart-select{position:relative;margin-top:7px;isolation:isolate}
+.smart-select>input{width:100%;height:48px;padding:0 45px 0 14px;border:1px solid #414a3b;border-radius:10px;background:#171c16;color:#f0f3e9;font:500 13px 'DM Sans',sans-serif;outline:none;transition:border-color .18s,box-shadow .18s,background .18s}
+.smart-select>input::placeholder{color:#7f8978}
+.smart-select>input:focus{border-color:var(--lime);background:#1d241a;box-shadow:0 0 0 3px rgba(213,255,98,.13)}
+.smart-select-chevron{position:absolute;right:7px;top:7px;width:34px;height:34px;border:0;border-radius:7px;background:transparent;color:#aab39f;font-size:20px;cursor:pointer}
+.smart-select-chevron:hover{background:#2b3425;color:var(--lime)}
+.smart-select-menu{position:absolute;z-index:50;left:0;right:0;top:calc(100% + 7px);max-height:270px;overflow-y:auto;padding:5px;border:1px solid #46513d;border-radius:11px;background:#20271e;box-shadow:0 16px 38px rgba(0,0,0,.55);overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#58664b #20271e}
+.smart-select-option{display:flex;width:100%;flex-direction:column;align-items:flex-start;gap:4px;padding:10px 12px;border:0;border-radius:7px;background:transparent;color:#edf1e8;text-align:left;cursor:pointer;transition:background .15s}
+.smart-select-option strong{font-size:13px;font-weight:600;line-height:1.3}
+.smart-select-option small{font-size:10px;color:#929d89;line-height:1.35}
+.smart-select-option:hover,.smart-select-option:focus-visible{background:#303b29;outline:none}
+.smart-select-option:hover strong,.smart-select-option:focus-visible strong{color:var(--lime)}
+.smart-select-empty{padding:16px 12px;color:#929d89;font-size:12px}
+.copy-smart-select .smart-select-menu{max-height:245px}
