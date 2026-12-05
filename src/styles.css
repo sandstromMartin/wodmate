@@ -390,3 +390,29 @@ html,body,#root{max-width:100%;overflow-x:hidden}
 .workout-list-view .card-bottom{grid-column:2;grid-row:1/4;flex-direction:row;align-items:center;gap:10px}
 .workout-list-view .completion-summary{display:flex;font-size:9px;white-space:nowrap}.workout-list-view .completion-summary small{display:none}
 @media(max-width:560px){.sort-control{width:100%;justify-content:space-between;margin:0 0 7px}.sort-control select{flex:1;max-width:none}.library-summary{flex-wrap:wrap}.workout-list-view .workout-card-body{grid-template-columns:minmax(0,1fr) auto}.workout-list-view .card-bottom{gap:4px}.workout-list-view .card-buttons{gap:2px}.workout-list-view .small-icon-button{width:29px;height:29px}}
+
+/* Easy wins: quick exercise discovery, favorites, undo and completion history */
+.exercise-quick-label{padding:8px 11px 6px;color:#899580;font:500 9px 'DM Mono',monospace;letter-spacing:1px}
+.exercise-option-wrap{display:flex;align-items:center;gap:4px;padding-right:5px;border-radius:8px}
+.exercise-option-wrap .smart-select-option{flex:1;min-width:0}
+.exercise-favorite-toggle{width:34px;height:34px;flex-shrink:0;display:grid;place-items:center;border:0;border-radius:7px;background:transparent;color:#899580}
+.exercise-favorite-toggle:hover,.exercise-favorite-toggle.is-favorite{color:var(--lime);background:#303a28}
+.exercise-option-wrap:hover{background:#2a3425}
+.completion-summary{border:0;background:transparent;padding:4px 6px;border-radius:7px;text-align:left;cursor:pointer;transition:background .16s,transform .16s}
+.completion-summary:hover{background:#293323;transform:translateY(-1px)}
+.completion-summary em{font-style:normal;color:#829078;font-size:8px;opacity:0;transition:opacity .15s}
+.completion-summary:hover em,.completion-summary:focus-visible em{opacity:1}
+.toast-undo{margin-left:8px;padding:5px 9px;border:1px solid #718a36;border-radius:6px;background:#1d2716;color:var(--lime);font-size:10px;font-weight:700}
+.complete-workout-button{transition:transform .18s,background .18s,color .18s}
+.complete-workout-button:active{transform:scale(.88)}
+.complete-workout-button.has-completions{color:var(--lime)!important}
+@media(max-width:560px){.completion-summary em{opacity:1}.toast{gap:7px}.toast-undo{flex-shrink:0}}
+
+/* Workout completion controls on the individual workout detail page */
+.detail-completion-panel{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:20px 0 22px;padding:15px 16px;border:1px solid #3b4930;border-radius:11px;background:linear-gradient(110deg,#252e20,#1c211b)}
+.detail-completion-info{display:flex;flex-direction:column;gap:5px;min-width:0}
+.detail-completion-info strong{font:600 13px 'Space Grotesk',sans-serif;color:#d5ff62}
+.detail-completion-info span{font-size:10px;color:#929b8a}
+.detail-completion-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.detail-log-button{white-space:nowrap}
+@media(max-width:560px){.detail-completion-panel{align-items:stretch;flex-direction:column;gap:12px}.detail-completion-actions{display:grid;grid-template-columns:1fr 1fr}.detail-completion-actions.is-empty{grid-template-columns:1fr}.detail-completion-actions .button{width:100%;font-size:10px;padding:0 9px}}
