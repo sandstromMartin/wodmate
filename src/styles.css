@@ -416,3 +416,14 @@ html,body,#root{max-width:100%;overflow-x:hidden}
 .detail-completion-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
 .detail-log-button{white-space:nowrap}
 @media(max-width:560px){.detail-completion-panel{align-items:stretch;flex-direction:column;gap:12px}.detail-completion-actions{display:grid;grid-template-columns:1fr 1fr}.detail-completion-actions.is-empty{grid-template-columns:1fr}.detail-completion-actions .button{width:100%;font-size:10px;padding:0 9px}}
+
+/* Passdetaljer: tydligare hierarki mellan genomförande och huvudåtgärder */
+.detail-completion-panel{margin-bottom:16px}
+.detail-completion-actions{gap:10px}
+.detail-log-icon{width:42px;height:42px;min-width:42px;border:1px solid #718a42;background:#d5ff62;color:#17200f;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;transition:transform .16s ease,box-shadow .16s ease,background .16s ease}
+.detail-log-icon:hover{transform:translateY(-2px) scale(1.04);box-shadow:0 0 0 4px #d5ff6222}
+.detail-log-icon:active{transform:scale(.94)}
+.completion-count-pop{display:inline-block;transform-origin:left center;animation:detail-count-pop .32s cubic-bezier(.2,.8,.2,1)}
+@keyframes detail-count-pop{0%{transform:scale(.82);opacity:.55;color:#fff}65%{transform:scale(1.12);color:#e6ff9a}100%{transform:scale(1);opacity:1;color:#d5ff62}}
+.detail-actions .detail-edit-primary{order:-2}
+@media(max-width:560px){.detail-completion-panel{flex-direction:row;align-items:center}.detail-completion-actions{display:flex;flex-direction:row;align-items:center}.detail-completion-actions .button{width:auto}.detail-log-icon{width:40px;height:40px;min-width:40px}}
